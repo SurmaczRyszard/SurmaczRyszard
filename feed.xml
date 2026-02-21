@@ -3,7 +3,7 @@
     <title>Ryszard Surmacz</title>
     <link href="https://surmaczryszard.github.io/feed.xml" rel="self" />
     <link href="https://surmaczryszard.github.io" />
-    <updated>2026-02-21T15:05:01+01:00</updated>
+    <updated>2026-02-21T15:10:19+01:00</updated>
     <author>
         <name>R.S.</name>
     </author>
@@ -16,10 +16,12 @@
         </author>
         <link href="https://surmaczryszard.github.io/internship-at-rfa.html"/>
         <id>https://surmaczryszard.github.io/internship-at-rfa.html</id>
+        <media:content url="https://surmaczryszard.github.io/media/posts/7/22-2.png" medium="image" />
 
         <updated>2026-02-15T17:40:22+01:00</updated>
             <summary>
                 <![CDATA[
+                        <img src="https://surmaczryszard.github.io/media/posts/7/22-2.png" alt="" />
                     
   <p>
     In January of 2026, I started an internship at Rocket Factory Augsburg in a 3D Printing Lab. It is an amazing opportunity for me to develop myself in the New Space industry by working in a European startup.
@@ -29,6 +31,7 @@
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://surmaczryszard.github.io/media/posts/7/22-2.png" class="type:primaryImage" alt="" /></p>
                 
   <p>
     In January of 2026, I started an internship at Rocket Factory Augsburg in a 3D Printing Lab. It is an amazing opportunity for me to develop myself in the New Space industry by working in a European startup.
